@@ -9,7 +9,7 @@
 A single sentence about Indonesia — volcano sunrises, a street cart
 that changes your life, and beaches so clear you double-check your
 flight home before leaving. The entry is 158 characters, inside the
-1–280 gate.
+1–280 gate. One sentence, no dependencies.
 
 ## How it works
 
